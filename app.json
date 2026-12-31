@@ -22,7 +22,8 @@
       "package": "com.kprcas.lablink",
       "permissions": [
         "android.permission.CAMERA",
-        "android.permission.FLASHLIGHT"
+        "android.permission.FLASHLIGHT",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "plugins": [
@@ -32,6 +33,12 @@
           "cameraPermission": "Allow LabLink to access your camera to scan sample barcodes and QR codes."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "db50a0e8-378a-4324-ac2f-ad28cfc285c5"
+      }
+    },
+    "owner": "varshaaa18"
   }
 }
