@@ -1,6 +1,6 @@
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
-import { colors, spacing } from '../theme';
+import { borderRadius, colors, shadows, spacing } from '../theme';
 
 export default function Card({ children, style }) {
   return <View style={[styles.card, style]}>{children}</View>;
@@ -8,10 +8,11 @@ export default function Card({ children, style }) {
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: colors.surface,
-    borderRadius: 12,
-    padding: spacing.md,
+    backgroundColor: colors.card,
+    borderRadius: borderRadius.md,
+    padding: spacing.lg,
     borderWidth: 1,
     borderColor: colors.border,
+    ...shadows.sm,
   },
 });

@@ -10,13 +10,28 @@
       "backgroundColor": "#FFFFFF"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "LabLink uses the camera to scan sample barcodes and QR codes."
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#FFFFFF"
+        "backgroundColor": "#0B63CE"
       },
-      "package": "com.kprcas.lablink"
-    }
+      "package": "com.kprcas.lablink",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.FLASHLIGHT"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow LabLink to access your camera to scan sample barcodes and QR codes."
+        }
+      ]
+    ]
   }
 }
